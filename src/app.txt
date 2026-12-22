@@ -1,0 +1,2 @@
+legacy gitflow service
+feature -> develop -> master, releases tagged (semver)
